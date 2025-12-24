@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shashank Sathish | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Shashank<span>.</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://github.com/shankyyy81" target="_blank" class="nav-icon-btn">GitHub</a>
+        <a href="https://www.linkedin.com/in/shanky05" target="_blank" class="nav-icon-btn">LinkedIn</a>
+        <!-- Replace resume.pdf with the actual file name you upload in the same folder -->
+        <a href="shashank_resume.pdf" target="_blank" class="nav-cta">Download CV</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">B.Tech IT Student • Developer</p>
+      <h1 class="hero-title">Hi, I'm <span>Shashank Sathish</span></h1>
+      <p class="hero-text">
+        Building end-to-end systems in web development and quantitative finance,
+        with experience in full-stack apps, risk analytics, and real-time simulation.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary-btn">View Portfolio</a>
+        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="section-container">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div class="about-text fade-in">
+          <p>
+            I am a third-year B.Tech student in Information Technology at
+            Sri Sivasubramaniya Nadar College of Engineering (2023–2027), currently
+            maintaining a CGPA of 8.057. I enjoy designing and developing full-stack
+            systems that combine robust backend logic with clean, intuitive interfaces.
+          </p>
+          <p>
+            My interests span emergency response systems, financial risk analytics,
+            and scalable web applications. I focus on writing maintainable code and
+            solving real-world problems through technology.
+          </p>
+        </div>
+        <div class="about-skills slide-in-right">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li><span>Programming:</span> Python, Java, C++</li>
+            <li><span>Frameworks & DB:</span> FastAPI, MySQL</li>
+            <li><span>Tools & Platforms:</span> Git, GitHub, VS Code</li>
+          </ul>
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Teamwork</li>
+            <li>Problem-solving</li>
+            <li>Adaptability</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects / Portfolio -->
+  <section class="section" id="projects">
+    <div class="section-container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card fade-up">
+          <div class="project-thumb project-thumb-1"></div>
+          <div class="project-content">
+            <h3 class="project-title">Emergency Vehicle Route Optimization System</h3>
+            <p class="project-desc">
+              Full-stack emergency response system using a Python backend and React frontend
+              to enable real-time vehicle routing and traffic management in Chennai.
+            </p>
+            <ul class="project-points">
+              <li>Designed traffic simulation engine using NumPy to handle 1000+ vehicles with 98% route prediction accuracy.</li>
+              <li>Implemented Leaflet.js maps for real-time tracking and visualization of emergency vehicle routes.</li>
+              <li>Performed edge-case testing to validate routing logic under diverse traffic scenarios.</li>
+            </ul>
+            <div class="project-links">
+              <!-- Put the real GitHub link when available -->
+              <a href="https://github.com/shankyyy81" target="_blank" class="btn small-btn">GitHub Link</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card fade-up">
+          <div class="project-thumb project-thumb-2"></div>
+          <div class="project-content">
+            <h3 class="project-title">Risk Analytics Dashboard</h3>
+            <p class="project-desc">
+              Full-stack financial analytics platform for real-time risk assessment and dashboarding,
+              powered by a FastAPI backend and React frontend.
+            </p>
+            <ul class="project-points">
+              <li>Automated computation of VaR, volatility, and Sharpe ratio using NumPy and Pandas.</li>
+              <li>Integrated Yahoo Finance API with caching to reduce API calls by 60% and improve responsiveness.</li>
+              <li>Enabled interactive portfolio risk visualization for faster, data-driven decisions.</li>
+            </ul>
+            <div class="project-links">
+              <!-- Put the real GitHub link when available -->
+              <a href="https://github.com/shankyyy81" target="_blank" class="btn small-btn">GitHub Link</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements & Activities -->
+  <section class="section" id="achievements">
+    <div class="section-container">
+      <h2 class="section-title">Achievements & Activities</h2>
+      <div class="two-column-grid">
+        <div class="card fade-in">
+          <h3>Achievements</h3>
+          <ul>
+            <li>Finalist – BIT-N-BUILD Around the World International Hackathon 2024.</li>
+            <li>Top rank in Class 10 Science department; placed in top 1% of 100 students.</li>
+            <li>Awarded by RISE Institute, Chennai for outstanding performance in Class 12 CBSE exams.</li>
+          </ul>
+        </div>
+        <div class="card slide-in-right">
+          <h3>University Activities</h3>
+          <ul>
+            <li>Core Volunteer – SSN IEEE Computer Society (Oct 2024 – Present).</li>
+            <li>Active Volunteer – SSN Youth Red Cross (Sep 2023 – Present).</li>
+            <li>Core Committee Member (AI/ML) – SSN Coding Club (Sep 2025 – Present).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-alt" id="contact">
+    <div class="section-container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <p>
+            Open to internships, collaborations, and discussions around web development,
+            financial analytics, and scalable systems.
+          </p>
+          <ul class="contact-list">
+            <li><span>Email:</span> shashank2310219@ssn.edu.in</li>
+            <li><span>Phone:</span> +91 9962090011</li>
+            <li><span>GitHub:</span> github.com/shankyyy81</li>
+            <li><span>LinkedIn:</span> linkedin.com/in/shanky05</li>
+          </ul>
+        </div>
+        <form class="contact-form slide-in-right">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn primary-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Shashank Sathish. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
